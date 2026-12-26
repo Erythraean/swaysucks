@@ -1,7 +1,7 @@
 .POSIX:
 .SUFFIXES: .c .o
 
-CC         ?= cc
+CC = cc
 PKG_CONFIG ?= pkg-config
 
 WLS_DIR     = ../wlsucks
