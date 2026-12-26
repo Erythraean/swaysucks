@@ -8,7 +8,7 @@ WLS_DIR     = ../wlsucks
 PKGS        = wayland-server xkbcommon pixman-1 libdrm gbm egl glesv2 libseat libinput libudev xcb freetype2
 
 CFLAGS     ?= -O2 -pipe
-WFLAGS      = -std=c11 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -Wpedantic \
+WFLAGS      = -std=c11 -Wall -Wextra -Wpedantic \
               -Wno-unused-parameter -I$(WLS_DIR)/include -I$(WLS_DIR)/protocols
 PKG_CFLAGS != $(PKG_CONFIG) --cflags $(PKGS)
 PKG_LIBS   != $(PKG_CONFIG) --libs $(PKGS)
