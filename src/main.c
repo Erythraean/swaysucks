@@ -1,4 +1,7 @@
 #define _POSIX_C_SOURCE 200809L
+#define _DEFAULT_SOURCE
+#define __BSD_VISIBLE 1
+
 #include <GLES2/gl2.h>
 #include <ctype.h>
 #include <errno.h>
